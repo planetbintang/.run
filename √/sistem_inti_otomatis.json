@@ -1,0 +1,50 @@
+{
+  "nama": "Sistem Inti Otomatis PlanetBintang",
+  "versi": "1.0",
+  "bahasa": "id-ID",
+  "fungsi": [
+    "penginputan_otomatis",
+    "pelaksanaan_tugas_terjadwal",
+    "pemeriksaan_integritas",
+    "sinkronisasi_konfigurasi_repositori"
+  ],
+  "cakupan": "repositori_ini",
+  "mode": "terkendali",
+  "mesin_ai": {
+    "izin": [
+      "baca",
+      "validasi",
+      "tulis_dengan_kendali"
+    ],
+    "larangan": [
+      "menghapus_file_lama",
+      "menimpa_tanpa_pemeriksaan",
+      "membuat_alur_kerja_github_actions"
+    ],
+    "rahasia": "gunakan_penyimpanan_rahasia_lingkungan_dan_jangan_simpan_kredensial_di_repositori"
+  },
+  "pebe": {
+    "nama": "pebe",
+    "peran": "server_file_inti",
+    "protokol": "pb://",
+    "host": null,
+    "dns": [],
+    "ip": null,
+    "port": null,
+    "akar_folder": "√/",
+    "berkas_sistem": [
+      "√/mesin_ai.json",
+      "√/pebe.json"
+    ],
+    "tls": "wajib",
+    "akses_tulis": "terbatas",
+    "validasi_jalur": true,
+    "status": "belum_dikonfigurasi"
+  },
+  "pencatatan": {
+    "catat_setiap_perubahan": true,
+    "validasi_sebelum_penulisan": true,
+    "perlu_persetujuan_untuk_perubahan_eksternal": true
+  },
+  "status": "konfigurasi_inti_tersedia_runtime_belum_dijalankan"
+}
